@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div >
+    <div >
+        <form action="Cadastrar" method="get">
+        <h1>Cadastrar Usuario</h1>
+        <fieldset>
+            <legend>1 Dados pessoais</legend>
+            <label for="txtnome">nome</label>
+            <input type="text" name="nome" id="txtnome">
+
+            <label for="txtemail">Email</label>
+            <input type="email" name="Email" id="txtemail">
+
+            <label for="txtsenha">Senha</label>
+            <input type="password" name="Senha" id="txtsenha">
+
+            <label for="txtconfirmar">Confirmar senha</label>   
+            <input type="password" name="Confirmar senha" id="txtconfirmar">
+
+            <label for="txtIdade">Idade</label>
+
+            <input type="radio" name="Idade" id="txtIdade">
+            <label for="Idade">Acima de 17</label>
+
+            <input type="radio" name="Idade" id="txtIdade2" value="Abaixo ou igual a 17">
+            <label for="Idade2">Abaixo ou igual a 17</label>
+
+        </fieldset>
+        <fieldset>
+            <legend>2 Perfil</legend>
+        
+            <label for="txtdescrição">Descrição:</label>
+            <textarea name="descrição" id="txtdescrição" cols="20" rows="2"></textarea>
+        
+            <label for="txtperfil">Perfil trabalho</label>
+            <select name="perfil" id="txtperfil">
+            <option value="Front-End Designer">Front-End Designer</option>
+            <option value="Back-end Designer">Back-end Designer</option>
+        
+            <label for="txtInteresses">Interesses:</label>
+            <input type="checkbox" name="txtInteresses" id="Interesses">
+            <label for="Interesses">Programador</label>
+            <br>
+            <input type="checkbox" name="txtDesign" id="Design">
+            <label for="Design">Design</label>
+            <br>
+            <input type="checkbox" name="txtAnalista" id="Analista">
+            <label for="Analista">Analista</label>
+
+
+
+
+        </fieldset>
+        <input type="submit" value="Enviar">
+        </form>
+    </div>
+</div>
+
+   
+</body>
+</html>
